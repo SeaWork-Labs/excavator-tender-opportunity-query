@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "挖掘机招投标商机查询"
+display_name_en: "Excavator Tender Opportunity Search"
+short_description: "挖掘机招中标首页快查，核验机型吨位、斗容排放、属具租赁与交付验收"
+description: "查询挖掘机整机采购、批量或年度框架、租赁维保、属具配件及配套中标线索，覆盖履带式与轮式液压挖掘机、小型微挖、中型与大型挖掘机、矿用挖掘机、正铲与反铲、长臂与加长臂、拆除与拆楼机、湿地与水陆两用、电动新能源与混合动力机型，以及挖斗、破碎锤、快速连接器等属具、配件备件、租赁、维修保养、检测检验、改造升级、以旧换新与再制造、回收处置及操作培训。默认全国近30天第1页，按需核验机型与型号、整机吨位与斗容、发动机功率与非道路移动机械排放阶段、液压系统与动臂斗杆、最大挖掘深度与半径、履带或轮式底盘、属具与随机工具、数量配置、质保三包与售后网点、交期与交付地点、安装调试与验收、操作培训、编码登记与操作资质、原厂授权、租赁台班或月租计价及价格口径；区分新机采购、批量或年度框架、干租湿租与融资租赁、属具配件、维保大修、检测年检、排放与智能化改造、以旧换新、处置及培训，不把土石方开挖及场内运输等工程施工服务、工程机械设备全品类目录、装载机推土机压路机起重机叉车等其他整机、农业机械与机床、通用属具或液压件单独采购、乘用车与通用载货车辆、耗材油料、设备保险及智慧工地软件平台默认归入。分析默认近6个月并披露样本边界，不把关键词命中当确定可投商机。"
+default_prompt: "使用 $excavator-tender-opportunity-query 查询挖掘机招投标商机，默认全国近30天第1页，按需核验机型吨位、斗容排放、属具租赁和交付验收。"
+examples_zh:
+- "查询江苏近30天挖掘机招投标商机，先展示第1页，按履带式、轮式、小型微挖和长臂拆除机型分类。"
+- "核验我提供的挖掘机采购公告，整理机型与吨位斗容、发动机功率与排放阶段、动臂斗杆与最大挖掘深度、属具与数量配置、质保与售后网点、交期验收、操作培训、原厂授权和价格口径。"
+- "分析挖掘机招中标情况，未指定时间时默认近6个月，区分新机采购、批量框架、干租湿租与融资租赁、属具配件、维保大修、检测年检与改造置换，并说明样本覆盖与金额可比性限制。"
+examples_en:
+- "Find excavator tender opportunities in Jiangsu from the past 30 days, starting with page one and grouping crawler, wheeled, mini and long-reach machines."
+- "Check my excavator procurement notice for machine type and model, operating weight, bucket capacity, engine power and emission stage, boom, arm and digging depth, attachments, quantity, warranty and service network, delivery, acceptance, operator training, dealer authorisation, and price basis."
+- "Analyze excavator tenders and awards, defaulting to the past six calendar months when unspecified, separating new machine purchases, framework deals, dry or wet rental and leasing, attachments and parts, maintenance, inspection, and retrofit while disclosing sample and amount-comparability limits."
+interface:
+  display_name: "挖掘机招投标商机查询"
+  short_description: "挖掘机招中标首页快查，核验机型吨位、斗容排放、属具租赁与交付验收"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $excavator-tender-opportunity-query 查询挖掘机招投标商机，默认全国近30天第1页，按需核验机型吨位、斗容排放、属具租赁和交付验收。"
